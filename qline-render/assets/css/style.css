@@ -1,0 +1,29 @@
+:root { --maroon:#7a1c24; --maroon-dark:#5a1218; --gold:#c9a227; --ink:#221c1c; --paper:#f4f5f7; }
+body { background: var(--paper); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.qline-nav { background: var(--maroon); }
+.qline-nav .navbar-brand { font-weight: 800; letter-spacing: .5px; font-size: 1.4rem; }
+.qline-nav .navbar-brand span { color: var(--gold); }
+.qline-nav .nav-link:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.btn-gold { background: var(--gold); color: #2a2000; border: 0; font-weight: 600; }
+.btn-gold:hover { background: #b8921f; color: #2a2000; }
+.btn-maroon { background: var(--maroon); color: #fff; border: 0; }
+.btn-maroon:hover { background: var(--maroon-dark); color: #fff; }
+.qline-footer { background: var(--maroon-dark); color: #e9d9da; }
+h1, h2, h3 { font-weight: 700; }
+.page-title { border-left: 6px solid var(--gold); padding-left: .75rem; margin-bottom: 1.25rem; }
+.card { border: 1px solid #dfe1e5; border-radius: 6px; }
+.card-header { background: #fff; font-weight: 600; }
+.table thead th { background: var(--maroon); color: #fff; font-weight: 600; white-space: nowrap; }
+.table thead th a { color: #fff !important; }
+
+/* Now-serving board: the memorable element */
+.board-tile { background: #fff; border: 1px solid #dfe1e5; border-top: 6px solid var(--maroon); border-radius: 6px; padding: 1rem 1.25rem; height: 100%; }
+.board-tile .svc { font-weight: 600; }
+.board-tile .dept { font-size: .85rem; color: #6b6b6b; }
+.board-number { font-size: 3rem; font-weight: 800; line-height: 1; color: var(--maroon); font-variant-numeric: tabular-nums; margin: .6rem 0 .2rem; }
+.board-number.idle { color: #b9b9b9; }
+.ticket-big { font-size: 3.5rem; font-weight: 800; color: var(--maroon); line-height: 1; }
+.stat { font-size: 2rem; font-weight: 800; color: var(--maroon); line-height: 1.1; }
+.bar-track { background: #e8e8ec; border-radius: 4px; height: 14px; }
+.bar-fill { background: var(--gold); height: 100%; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
